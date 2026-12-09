@@ -161,7 +161,7 @@ async function assignHelpRequest(issueId, email) {
     let accountId = await convertEmail(email)
 
     if (!accountId) {
-        console.log(`Could not find Jira account for email ${email}, attempting to assign the system user`)
+        console.log('Could not find Jira account for the requested user, attempting to assign the system user')
         accountId = await getSystemAccountId()
     }
 
@@ -256,7 +256,7 @@ async function convertEmail(email) {
             return res[0].accountId || res[0].name
         }
 
-        console.log(`No Jira user found for email: ${email}`)
+        console.log('No Jira user found for the supplied email')
         return getSystemAccountId()
     } catch(ex) {
         console.log("Querying username failed: " + ex)
