@@ -18,7 +18,7 @@
     "applicationinsights": "^2.2.2",
     "config": "^4.4.1",
     "jira-client": "^8.2.2",
-    "js-yaml": "^4.2.0",
+    "js-yaml": "^4.3.3",
     "lodash": "^4.17.21"
   },
   "devDependencies": {
